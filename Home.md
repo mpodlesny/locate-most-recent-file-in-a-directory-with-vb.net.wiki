@@ -15,3 +15,5 @@ Here is the code to retrieve the most recent file in a directory
         Return strFileName
 
     End Function
+
+In this example we only look at files that are of csv type and begin with "GLNo1_" ... you can make the file name anything you want.
